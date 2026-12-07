@@ -1,0 +1,46 @@
+{
+  "summary": "truncation + misalignment + two bit flips (one shared block)",
+  "bit_flips": [
+    {
+      "block": "shared-base-3",
+      "payload_byte_offset": 77,
+      "xor_mask": "0x5A",
+      "final_file_offset": 1893,
+      "affects_archives": [
+        "arch-2026-11-20",
+        "arch-2026-12-01",
+        "arch-2026-12-07"
+      ]
+    },
+    {
+      "block": "v2-log-2",
+      "payload_byte_offset": 123,
+      "xor_mask": "0x3C",
+      "final_file_offset": 7527,
+      "affects_archives": [
+        "arch-2026-12-01"
+      ]
+    }
+  ],
+  "misalignment": {
+    "insert_after_block": "shared-base-1",
+    "insert_offset_final": 1150,
+    "junk_length": 64,
+    "junk_hex": "3c3c3c4d4953414c49474e2d5348494d20696e7365727465642d62792d636f72727570746f723e3e3e3c3c3c4d4953414c49474e2d5348494d20696e73657274",
+    "effect": "manifest offsets for every later frame are stale by 64 bytes; locator resyncs via magic+id scan"
+  },
+  "truncation": {
+    "cut_offset_final": 11404,
+    "bytes_removed": 2565,
+    "cut_enters_block": "v3-log-4",
+    "cut_into_frame_bytes": 32,
+    "blocks_lost_or_partial": [
+      "v3-log-4 (32-byte frame stub)",
+      "v3-log-5",
+      "v4-only-0",
+      "v4-only-1",
+      "v4-only-2"
+    ]
+  },
+  "manifest_untouched": true
+}

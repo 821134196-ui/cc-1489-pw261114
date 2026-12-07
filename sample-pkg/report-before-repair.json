@@ -1,0 +1,1499 @@
+{
+  "package_dir": "/workspace/sample-pkg",
+  "package": "pointwise-delivery-sample",
+  "generated_at": "2026-12-07T10:00:00Z",
+  "block_size": 512,
+  "pack_bytes_current": 11404,
+  "pack_bytes_original_implied": 13905,
+  "repair_log_bytes": 0,
+  "repair_records": 0,
+  "repair_block_bytes": 0,
+  "overlay_warnings": [],
+  "manifest_warnings": [],
+  "corruption": {
+    "summary": "truncation + misalignment + two bit flips (one shared block)",
+    "bit_flips": [
+      {
+        "block": "shared-base-3",
+        "payload_byte_offset": 77,
+        "xor_mask": "0x5A",
+        "final_file_offset": 1893,
+        "affects_archives": [
+          "arch-2026-11-20",
+          "arch-2026-12-01",
+          "arch-2026-12-07"
+        ]
+      },
+      {
+        "block": "v2-log-2",
+        "payload_byte_offset": 123,
+        "xor_mask": "0x3C",
+        "final_file_offset": 7527,
+        "affects_archives": [
+          "arch-2026-12-01"
+        ]
+      }
+    ],
+    "misalignment": {
+      "insert_after_block": "shared-base-1",
+      "insert_offset_final": 1150,
+      "junk_length": 64,
+      "junk_hex": "3c3c3c4d4953414c49474e2d5348494d20696e7365727465642d62792d636f72727570746f723e3e3e3c3c3c4d4953414c49474e2d5348494d20696e73657274",
+      "effect": "manifest offsets for every later frame are stale by 64 bytes; locator resyncs via magic+id scan"
+    },
+    "truncation": {
+      "cut_offset_final": 11404,
+      "bytes_removed": 2565,
+      "cut_enters_block": "v3-log-4",
+      "cut_into_frame_bytes": 32,
+      "blocks_lost_or_partial": [
+        "v3-log-4 (32-byte frame stub)",
+        "v3-log-5",
+        "v4-only-0",
+        "v4-only-1",
+        "v4-only-2"
+      ]
+    },
+    "manifest_untouched": true
+  },
+  "block_counts_base": {
+    "ok-index": 2,
+    "ok-scan": 16,
+    "corrupt": 2,
+    "truncated": 1,
+    "missing": 4
+  },
+  "block_counts_effective": {
+    "ok-index": 2,
+    "ok-scan": 16,
+    "corrupt": 2,
+    "truncated": 1,
+    "missing": 4
+  },
+  "blocks": [
+    {
+      "id": "shared-base-0",
+      "expected_sha256": "be73137700f7e2d0cbf3b9062a2b550f5249338955cce384190ccd5919991014",
+      "length": 512,
+      "manifest_offset": 0,
+      "base_state": "ok-index",
+      "base_detail": "verified at manifest offset",
+      "resolved_offset": 0,
+      "located_by": "manifest-offset",
+      "effective_state": "ok-index",
+      "effective_detail": "verified at manifest offset",
+      "actual_sha256": "be73137700f7e2d0cbf3b9062a2b550f5249338955cce384190ccd5919991014",
+      "used_by": [
+        {
+          "archive": "arch-2026-11-20",
+          "path": "shared/base.txt"
+        },
+        {
+          "archive": "arch-2026-12-01",
+          "path": "shared/base.txt"
+        },
+        {
+          "archive": "arch-2026-12-07",
+          "path": "shared/base.txt"
+        }
+      ]
+    },
+    {
+      "id": "shared-base-1",
+      "expected_sha256": "a73b6e67b7f4877615ced4b8a09f1409038b1d12b2e02ba6a6197e79de16e697",
+      "length": 512,
+      "manifest_offset": 575,
+      "base_state": "ok-index",
+      "base_detail": "verified at manifest offset",
+      "resolved_offset": 575,
+      "located_by": "manifest-offset",
+      "effective_state": "ok-index",
+      "effective_detail": "verified at manifest offset",
+      "actual_sha256": "a73b6e67b7f4877615ced4b8a09f1409038b1d12b2e02ba6a6197e79de16e697",
+      "used_by": [
+        {
+          "archive": "arch-2026-11-20",
+          "path": "shared/base.txt"
+        },
+        {
+          "archive": "arch-2026-12-01",
+          "path": "shared/base.txt"
+        },
+        {
+          "archive": "arch-2026-12-07",
+          "path": "shared/base.txt"
+        }
+      ]
+    },
+    {
+      "id": "shared-base-2",
+      "expected_sha256": "08c165b174b42b2bd9e1e442353ea065892a553c0fd08f4b7d8cdbc5d91d300c",
+      "length": 512,
+      "manifest_offset": 1150,
+      "base_state": "ok-scan",
+      "base_detail": "manifest offset 1150 stale/invalid; relocated frame at 1214 by magic+id scan",
+      "resolved_offset": 1214,
+      "located_by": "scan-resync",
+      "effective_state": "ok-scan",
+      "effective_detail": "manifest offset 1150 stale/invalid; relocated frame at 1214 by magic+id scan",
+      "actual_sha256": "08c165b174b42b2bd9e1e442353ea065892a553c0fd08f4b7d8cdbc5d91d300c",
+      "used_by": [
+        {
+          "archive": "arch-2026-11-20",
+          "path": "shared/base.txt"
+        },
+        {
+          "archive": "arch-2026-12-01",
+          "path": "shared/base.txt"
+        },
+        {
+          "archive": "arch-2026-12-07",
+          "path": "shared/base.txt"
+        }
+      ]
+    },
+    {
+      "id": "shared-base-3",
+      "expected_sha256": "b01346703931946bf95ebaf148671a3f4dc088103c997bcc9af63caf08875cce",
+      "length": 512,
+      "manifest_offset": 1725,
+      "base_state": "corrupt",
+      "base_detail": "frame at 1789 has id shared-base-3 but payload digest 858e89595e37cc15 != manifest b01346703931946b (frame crc_ok=False)",
+      "resolved_offset": 1789,
+      "located_by": "scan-resync",
+      "effective_state": "corrupt",
+      "effective_detail": "frame at 1789 has id shared-base-3 but payload digest 858e89595e37cc15 != manifest b01346703931946b (frame crc_ok=False)",
+      "actual_sha256": "858e89595e37cc15dacebbbaf84afcf4b6561ca2e7118336b0456f531168fbf9",
+      "used_by": [
+        {
+          "archive": "arch-2026-11-20",
+          "path": "shared/base.txt"
+        },
+        {
+          "archive": "arch-2026-12-01",
+          "path": "shared/base.txt"
+        },
+        {
+          "archive": "arch-2026-12-07",
+          "path": "shared/base.txt"
+        }
+      ]
+    },
+    {
+      "id": "shared-base-4",
+      "expected_sha256": "0ce03843ad34fd774b613dfa8d1aac6156cdd61ade591e0cca4d2c29b0df967b",
+      "length": 512,
+      "manifest_offset": 2300,
+      "base_state": "ok-scan",
+      "base_detail": "manifest offset 2300 stale/invalid; relocated frame at 2364 by magic+id scan",
+      "resolved_offset": 2364,
+      "located_by": "scan-resync",
+      "effective_state": "ok-scan",
+      "effective_detail": "manifest offset 2300 stale/invalid; relocated frame at 2364 by magic+id scan",
+      "actual_sha256": "0ce03843ad34fd774b613dfa8d1aac6156cdd61ade591e0cca4d2c29b0df967b",
+      "used_by": [
+        {
+          "archive": "arch-2026-11-20",
+          "path": "shared/base.txt"
+        },
+        {
+          "archive": "arch-2026-12-01",
+          "path": "shared/base.txt"
+        },
+        {
+          "archive": "arch-2026-12-07",
+          "path": "shared/base.txt"
+        }
+      ]
+    },
+    {
+      "id": "shared-base-5",
+      "expected_sha256": "0fbf2c2f037c7fd39209f8bc6f8a10723d7467aa7abf686662999e8d781ce1e8",
+      "length": 512,
+      "manifest_offset": 2875,
+      "base_state": "ok-scan",
+      "base_detail": "manifest offset 2875 stale/invalid; relocated frame at 2939 by magic+id scan",
+      "resolved_offset": 2939,
+      "located_by": "scan-resync",
+      "effective_state": "ok-scan",
+      "effective_detail": "manifest offset 2875 stale/invalid; relocated frame at 2939 by magic+id scan",
+      "actual_sha256": "0fbf2c2f037c7fd39209f8bc6f8a10723d7467aa7abf686662999e8d781ce1e8",
+      "used_by": [
+        {
+          "archive": "arch-2026-11-20",
+          "path": "shared/base.txt"
+        },
+        {
+          "archive": "arch-2026-12-01",
+          "path": "shared/base.txt"
+        },
+        {
+          "archive": "arch-2026-12-07",
+          "path": "shared/base.txt"
+        }
+      ]
+    },
+    {
+      "id": "v1-log-0",
+      "expected_sha256": "13aa401293f5336964a2b7293db21baec3b29087912f73bbdffb3053c0154715",
+      "length": 512,
+      "manifest_offset": 3450,
+      "base_state": "ok-scan",
+      "base_detail": "manifest offset 3450 stale/invalid; relocated frame at 3514 by magic+id scan",
+      "resolved_offset": 3514,
+      "located_by": "scan-resync",
+      "effective_state": "ok-scan",
+      "effective_detail": "manifest offset 3450 stale/invalid; relocated frame at 3514 by magic+id scan",
+      "actual_sha256": "13aa401293f5336964a2b7293db21baec3b29087912f73bbdffb3053c0154715",
+      "used_by": [
+        {
+          "archive": "arch-2026-11-20",
+          "path": "logs/week-47.log"
+        }
+      ]
+    },
+    {
+      "id": "v1-log-1",
+      "expected_sha256": "b44e280169a84e61f0609b15488058452f067a2b8d1dcb174fe428fa8f7890f7",
+      "length": 512,
+      "manifest_offset": 4020,
+      "base_state": "ok-scan",
+      "base_detail": "manifest offset 4020 stale/invalid; relocated frame at 4084 by magic+id scan",
+      "resolved_offset": 4084,
+      "located_by": "scan-resync",
+      "effective_state": "ok-scan",
+      "effective_detail": "manifest offset 4020 stale/invalid; relocated frame at 4084 by magic+id scan",
+      "actual_sha256": "b44e280169a84e61f0609b15488058452f067a2b8d1dcb174fe428fa8f7890f7",
+      "used_by": [
+        {
+          "archive": "arch-2026-11-20",
+          "path": "logs/week-47.log"
+        }
+      ]
+    },
+    {
+      "id": "v1-log-2",
+      "expected_sha256": "b0f58e57ebdb09dd76867091eb37efc479b70d67ee1dace444515c6cbc9a1521",
+      "length": 512,
+      "manifest_offset": 4590,
+      "base_state": "ok-scan",
+      "base_detail": "manifest offset 4590 stale/invalid; relocated frame at 4654 by magic+id scan",
+      "resolved_offset": 4654,
+      "located_by": "scan-resync",
+      "effective_state": "ok-scan",
+      "effective_detail": "manifest offset 4590 stale/invalid; relocated frame at 4654 by magic+id scan",
+      "actual_sha256": "b0f58e57ebdb09dd76867091eb37efc479b70d67ee1dace444515c6cbc9a1521",
+      "used_by": [
+        {
+          "archive": "arch-2026-11-20",
+          "path": "logs/week-47.log"
+        }
+      ]
+    },
+    {
+      "id": "v1-log-3",
+      "expected_sha256": "881f62a2d12dfebdd82052916f343cac7cff7892b090eff93aedb3a86ab0d36a",
+      "length": 512,
+      "manifest_offset": 5160,
+      "base_state": "ok-scan",
+      "base_detail": "manifest offset 5160 stale/invalid; relocated frame at 5224 by magic+id scan",
+      "resolved_offset": 5224,
+      "located_by": "scan-resync",
+      "effective_state": "ok-scan",
+      "effective_detail": "manifest offset 5160 stale/invalid; relocated frame at 5224 by magic+id scan",
+      "actual_sha256": "881f62a2d12dfebdd82052916f343cac7cff7892b090eff93aedb3a86ab0d36a",
+      "used_by": [
+        {
+          "archive": "arch-2026-11-20",
+          "path": "logs/week-47.log"
+        }
+      ]
+    },
+    {
+      "id": "cfg-settings-0",
+      "expected_sha256": "0caaf2b72e34151aa8407d393853827486ee91c2b279c95f78a4ba44103acf5c",
+      "length": 384,
+      "manifest_offset": 5730,
+      "base_state": "ok-scan",
+      "base_detail": "manifest offset 5730 stale/invalid; relocated frame at 5794 by magic+id scan",
+      "resolved_offset": 5794,
+      "located_by": "scan-resync",
+      "effective_state": "ok-scan",
+      "effective_detail": "manifest offset 5730 stale/invalid; relocated frame at 5794 by magic+id scan",
+      "actual_sha256": "0caaf2b72e34151aa8407d393853827486ee91c2b279c95f78a4ba44103acf5c",
+      "used_by": [
+        {
+          "archive": "arch-2026-12-01",
+          "path": "config/settings.json"
+        },
+        {
+          "archive": "arch-2026-12-07",
+          "path": "config/settings.json"
+        }
+      ]
+    },
+    {
+      "id": "v2-log-0",
+      "expected_sha256": "9ee1717c4822e1ab6205f43c3734bd3a5325913ff2b56359f21793303c797d0e",
+      "length": 512,
+      "manifest_offset": 6178,
+      "base_state": "ok-scan",
+      "base_detail": "manifest offset 6178 stale/invalid; relocated frame at 6242 by magic+id scan",
+      "resolved_offset": 6242,
+      "located_by": "scan-resync",
+      "effective_state": "ok-scan",
+      "effective_detail": "manifest offset 6178 stale/invalid; relocated frame at 6242 by magic+id scan",
+      "actual_sha256": "9ee1717c4822e1ab6205f43c3734bd3a5325913ff2b56359f21793303c797d0e",
+      "used_by": [
+        {
+          "archive": "arch-2026-12-01",
+          "path": "logs/week-48.log"
+        }
+      ]
+    },
+    {
+      "id": "v2-log-1",
+      "expected_sha256": "5d8f726ffa56010837200d21d47ac8b547a02fc6e95de4718d86bdc6cea6b54f",
+      "length": 512,
+      "manifest_offset": 6748,
+      "base_state": "ok-scan",
+      "base_detail": "manifest offset 6748 stale/invalid; relocated frame at 6812 by magic+id scan",
+      "resolved_offset": 6812,
+      "located_by": "scan-resync",
+      "effective_state": "ok-scan",
+      "effective_detail": "manifest offset 6748 stale/invalid; relocated frame at 6812 by magic+id scan",
+      "actual_sha256": "5d8f726ffa56010837200d21d47ac8b547a02fc6e95de4718d86bdc6cea6b54f",
+      "used_by": [
+        {
+          "archive": "arch-2026-12-01",
+          "path": "logs/week-48.log"
+        }
+      ]
+    },
+    {
+      "id": "v2-log-2",
+      "expected_sha256": "8707d111b531edc73361cfbafb2cedda3bcb8918d49254a1a163f95f639bfead",
+      "length": 512,
+      "manifest_offset": 7318,
+      "base_state": "corrupt",
+      "base_detail": "frame at 7382 has id v2-log-2 but payload digest 286fcdb50ed5a429 != manifest 8707d111b531edc7 (frame crc_ok=False)",
+      "resolved_offset": 7382,
+      "located_by": "scan-resync",
+      "effective_state": "corrupt",
+      "effective_detail": "frame at 7382 has id v2-log-2 but payload digest 286fcdb50ed5a429 != manifest 8707d111b531edc7 (frame crc_ok=False)",
+      "actual_sha256": "286fcdb50ed5a429abcc2524f5740d7933408b3ed1cd0973877b3247fad4d944",
+      "used_by": [
+        {
+          "archive": "arch-2026-12-01",
+          "path": "logs/week-48.log"
+        }
+      ]
+    },
+    {
+      "id": "v2-log-3",
+      "expected_sha256": "b2e733cb8e5334e04c3b77c689b1e2c2ca44c0f0a6b79d391444d798e7a5f4f5",
+      "length": 512,
+      "manifest_offset": 7888,
+      "base_state": "ok-scan",
+      "base_detail": "manifest offset 7888 stale/invalid; relocated frame at 7952 by magic+id scan",
+      "resolved_offset": 7952,
+      "located_by": "scan-resync",
+      "effective_state": "ok-scan",
+      "effective_detail": "manifest offset 7888 stale/invalid; relocated frame at 7952 by magic+id scan",
+      "actual_sha256": "b2e733cb8e5334e04c3b77c689b1e2c2ca44c0f0a6b79d391444d798e7a5f4f5",
+      "used_by": [
+        {
+          "archive": "arch-2026-12-01",
+          "path": "logs/week-48.log"
+        }
+      ]
+    },
+    {
+      "id": "v2-log-4",
+      "expected_sha256": "0acc69438f1791bc2a36d6c75ad6ba8e4b6544ae0d9008fea714b134702a4421",
+      "length": 512,
+      "manifest_offset": 8458,
+      "base_state": "ok-scan",
+      "base_detail": "manifest offset 8458 stale/invalid; relocated frame at 8522 by magic+id scan",
+      "resolved_offset": 8522,
+      "located_by": "scan-resync",
+      "effective_state": "ok-scan",
+      "effective_detail": "manifest offset 8458 stale/invalid; relocated frame at 8522 by magic+id scan",
+      "actual_sha256": "0acc69438f1791bc2a36d6c75ad6ba8e4b6544ae0d9008fea714b134702a4421",
+      "used_by": [
+        {
+          "archive": "arch-2026-12-01",
+          "path": "logs/week-48.log"
+        }
+      ]
+    },
+    {
+      "id": "v3-log-0",
+      "expected_sha256": "12db084b03d3b16548f56bc7ebf668ae729244134a25db08f46e37727c15b519",
+      "length": 512,
+      "manifest_offset": 9028,
+      "base_state": "ok-scan",
+      "base_detail": "manifest offset 9028 stale/invalid; relocated frame at 9092 by magic+id scan",
+      "resolved_offset": 9092,
+      "located_by": "scan-resync",
+      "effective_state": "ok-scan",
+      "effective_detail": "manifest offset 9028 stale/invalid; relocated frame at 9092 by magic+id scan",
+      "actual_sha256": "12db084b03d3b16548f56bc7ebf668ae729244134a25db08f46e37727c15b519",
+      "used_by": [
+        {
+          "archive": "arch-2026-12-07",
+          "path": "logs/week-49.log"
+        }
+      ]
+    },
+    {
+      "id": "v3-log-1",
+      "expected_sha256": "c94b2ea13389cc86621a28f37096e647a2bc0b3f7dce52657bd46177d59db866",
+      "length": 512,
+      "manifest_offset": 9598,
+      "base_state": "ok-scan",
+      "base_detail": "manifest offset 9598 stale/invalid; relocated frame at 9662 by magic+id scan",
+      "resolved_offset": 9662,
+      "located_by": "scan-resync",
+      "effective_state": "ok-scan",
+      "effective_detail": "manifest offset 9598 stale/invalid; relocated frame at 9662 by magic+id scan",
+      "actual_sha256": "c94b2ea13389cc86621a28f37096e647a2bc0b3f7dce52657bd46177d59db866",
+      "used_by": [
+        {
+          "archive": "arch-2026-12-07",
+          "path": "logs/week-49.log"
+        }
+      ]
+    },
+    {
+      "id": "v3-log-2",
+      "expected_sha256": "6636268403573592296f3ff4b8c2172d18ff3351851aadb71c272ba45c8e3d32",
+      "length": 512,
+      "manifest_offset": 10168,
+      "base_state": "ok-scan",
+      "base_detail": "manifest offset 10168 stale/invalid; relocated frame at 10232 by magic+id scan",
+      "resolved_offset": 10232,
+      "located_by": "scan-resync",
+      "effective_state": "ok-scan",
+      "effective_detail": "manifest offset 10168 stale/invalid; relocated frame at 10232 by magic+id scan",
+      "actual_sha256": "6636268403573592296f3ff4b8c2172d18ff3351851aadb71c272ba45c8e3d32",
+      "used_by": [
+        {
+          "archive": "arch-2026-12-07",
+          "path": "logs/week-49.log"
+        }
+      ]
+    },
+    {
+      "id": "v3-log-3",
+      "expected_sha256": "536da2d5a1901cc09aa52fc40d4f9c0106a93455b3eec1ee1e406536b9d9831e",
+      "length": 512,
+      "manifest_offset": 10738,
+      "base_state": "ok-scan",
+      "base_detail": "manifest offset 10738 stale/invalid; relocated frame at 10802 by magic+id scan",
+      "resolved_offset": 10802,
+      "located_by": "scan-resync",
+      "effective_state": "ok-scan",
+      "effective_detail": "manifest offset 10738 stale/invalid; relocated frame at 10802 by magic+id scan",
+      "actual_sha256": "536da2d5a1901cc09aa52fc40d4f9c0106a93455b3eec1ee1e406536b9d9831e",
+      "used_by": [
+        {
+          "archive": "arch-2026-12-07",
+          "path": "logs/week-49.log"
+        }
+      ]
+    },
+    {
+      "id": "v3-log-4",
+      "expected_sha256": "06925420982cc870a79a504c9977491c13d57b3f897159047f701b2f549c6257",
+      "length": 512,
+      "manifest_offset": 11308,
+      "base_state": "truncated",
+      "base_detail": "partial frame at 11372: frame-body-truncated",
+      "resolved_offset": 11372,
+      "located_by": "scan-resync",
+      "effective_state": "truncated",
+      "effective_detail": "partial frame at 11372: frame-body-truncated",
+      "actual_sha256": null,
+      "used_by": [
+        {
+          "archive": "arch-2026-12-07",
+          "path": "logs/week-49.log"
+        }
+      ]
+    },
+    {
+      "id": "v3-log-5",
+      "expected_sha256": "42b4bf362276fe7555fc165f177f12b3ad913743cef3303f638dd75abd7dc062",
+      "length": 256,
+      "manifest_offset": 11878,
+      "base_state": "missing",
+      "base_detail": "no frame with id v3-log-5 found in 11404 bytes",
+      "resolved_offset": null,
+      "located_by": null,
+      "effective_state": "missing",
+      "effective_detail": "no frame with id v3-log-5 found in 11404 bytes",
+      "actual_sha256": null,
+      "used_by": [
+        {
+          "archive": "arch-2026-12-07",
+          "path": "logs/week-49.log"
+        }
+      ]
+    },
+    {
+      "id": "v4-only-0",
+      "expected_sha256": "95ea84d783983b4560931a8665d9d49e93607f4c98db5899c818fb1b5d1ecb25",
+      "length": 512,
+      "manifest_offset": 12192,
+      "base_state": "missing",
+      "base_detail": "no frame with id v4-only-0 found in 11404 bytes",
+      "resolved_offset": null,
+      "located_by": null,
+      "effective_state": "missing",
+      "effective_detail": "no frame with id v4-only-0 found in 11404 bytes",
+      "actual_sha256": null,
+      "used_by": [
+        {
+          "archive": "arch-2026-12-08",
+          "path": "data/only-here.bin"
+        }
+      ]
+    },
+    {
+      "id": "v4-only-1",
+      "expected_sha256": "5ce404fc59f5ac93b362dd20fc31a1f3b664d89e831518a677d970f4bac60960",
+      "length": 512,
+      "manifest_offset": 12763,
+      "base_state": "missing",
+      "base_detail": "no frame with id v4-only-1 found in 11404 bytes",
+      "resolved_offset": null,
+      "located_by": null,
+      "effective_state": "missing",
+      "effective_detail": "no frame with id v4-only-1 found in 11404 bytes",
+      "actual_sha256": null,
+      "used_by": [
+        {
+          "archive": "arch-2026-12-08",
+          "path": "data/only-here.bin"
+        }
+      ]
+    },
+    {
+      "id": "v4-only-2",
+      "expected_sha256": "8c9d63c8e1a56bddda6487d150b020f6118427d9eb3ce8aa27af56af0d794bf4",
+      "length": 512,
+      "manifest_offset": 13334,
+      "base_state": "missing",
+      "base_detail": "no frame with id v4-only-2 found in 11404 bytes",
+      "resolved_offset": null,
+      "located_by": null,
+      "effective_state": "missing",
+      "effective_detail": "no frame with id v4-only-2 found in 11404 bytes",
+      "actual_sha256": null,
+      "used_by": [
+        {
+          "archive": "arch-2026-12-08",
+          "path": "data/only-here.bin"
+        }
+      ]
+    }
+  ],
+  "archives": [
+    {
+      "id": "arch-2026-11-20",
+      "name": "sample-backup",
+      "version": "2026-11-20",
+      "created_at": "2026-12-07T09:00:00Z",
+      "status_base": "partial",
+      "status_effective": "partial",
+      "files": [
+        {
+          "path": "shared/base.txt",
+          "size": 3072,
+          "expected_sha256": "ab87abf0ba09408639e9f6ecb7922dd096ea96c64c77370970dcd0e12a22ccf7",
+          "base": {
+            "archive": "arch-2026-11-20",
+            "path": "shared/base.txt",
+            "size": 3072,
+            "expected_sha256": "ab87abf0ba09408639e9f6ecb7922dd096ea96c64c77370970dcd0e12a22ccf7",
+            "layer": "base",
+            "complete": false,
+            "digest_sha256": null,
+            "digest_matches_manifest": null,
+            "readable_length": 2560,
+            "readable_sha256": "a9d994c49b9e206fba6bd511ac7c51578e04b1c03ed745093249315c72249459",
+            "ranges": [
+              {
+                "start": 0,
+                "end": 1536,
+                "length": 1536,
+                "block": "shared-base-0+shared-base-1+shared-base-2",
+                "state": "mixed",
+                "source": "",
+                "blocks": [
+                  "shared-base-0",
+                  "shared-base-1",
+                  "shared-base-2"
+                ],
+                "states": [
+                  "ok-index",
+                  "ok-index",
+                  "ok-scan"
+                ]
+              },
+              {
+                "start": 2048,
+                "end": 3072,
+                "length": 1024,
+                "block": "shared-base-4+shared-base-5",
+                "state": "ok-scan",
+                "source": "",
+                "blocks": [
+                  "shared-base-4",
+                  "shared-base-5"
+                ],
+                "states": [
+                  "ok-scan",
+                  "ok-scan"
+                ]
+              }
+            ],
+            "gaps": [
+              {
+                "start": 1536,
+                "end": 2048,
+                "length": 512,
+                "block": "shared-base-3",
+                "state": "corrupt"
+              }
+            ]
+          },
+          "effective": {
+            "archive": "arch-2026-11-20",
+            "path": "shared/base.txt",
+            "size": 3072,
+            "expected_sha256": "ab87abf0ba09408639e9f6ecb7922dd096ea96c64c77370970dcd0e12a22ccf7",
+            "layer": "effective",
+            "complete": false,
+            "digest_sha256": null,
+            "digest_matches_manifest": null,
+            "readable_length": 2560,
+            "readable_sha256": "a9d994c49b9e206fba6bd511ac7c51578e04b1c03ed745093249315c72249459",
+            "ranges": [
+              {
+                "start": 0,
+                "end": 1536,
+                "length": 1536,
+                "block": "shared-base-0+shared-base-1+shared-base-2",
+                "state": "mixed",
+                "source": "",
+                "blocks": [
+                  "shared-base-0",
+                  "shared-base-1",
+                  "shared-base-2"
+                ],
+                "states": [
+                  "ok-index",
+                  "ok-index",
+                  "ok-scan"
+                ]
+              },
+              {
+                "start": 2048,
+                "end": 3072,
+                "length": 1024,
+                "block": "shared-base-4+shared-base-5",
+                "state": "ok-scan",
+                "source": "",
+                "blocks": [
+                  "shared-base-4",
+                  "shared-base-5"
+                ],
+                "states": [
+                  "ok-scan",
+                  "ok-scan"
+                ]
+              }
+            ],
+            "gaps": [
+              {
+                "start": 1536,
+                "end": 2048,
+                "length": 512,
+                "block": "shared-base-3",
+                "state": "corrupt"
+              }
+            ]
+          }
+        },
+        {
+          "path": "logs/week-47.log",
+          "size": 2048,
+          "expected_sha256": "4fea13dc8eefe2e207092cc4b66e1017f406b96f790bbd1b2cbf50ed66a9169d",
+          "base": {
+            "archive": "arch-2026-11-20",
+            "path": "logs/week-47.log",
+            "size": 2048,
+            "expected_sha256": "4fea13dc8eefe2e207092cc4b66e1017f406b96f790bbd1b2cbf50ed66a9169d",
+            "layer": "base",
+            "complete": true,
+            "digest_sha256": "4fea13dc8eefe2e207092cc4b66e1017f406b96f790bbd1b2cbf50ed66a9169d",
+            "digest_matches_manifest": true,
+            "readable_length": 2048,
+            "readable_sha256": "4fea13dc8eefe2e207092cc4b66e1017f406b96f790bbd1b2cbf50ed66a9169d",
+            "ranges": [
+              {
+                "start": 0,
+                "end": 2048,
+                "length": 2048,
+                "block": "v1-log-0+v1-log-1+v1-log-2+v1-log-3",
+                "state": "ok-scan",
+                "source": "",
+                "blocks": [
+                  "v1-log-0",
+                  "v1-log-1",
+                  "v1-log-2",
+                  "v1-log-3"
+                ],
+                "states": [
+                  "ok-scan",
+                  "ok-scan",
+                  "ok-scan",
+                  "ok-scan"
+                ]
+              }
+            ],
+            "gaps": []
+          },
+          "effective": {
+            "archive": "arch-2026-11-20",
+            "path": "logs/week-47.log",
+            "size": 2048,
+            "expected_sha256": "4fea13dc8eefe2e207092cc4b66e1017f406b96f790bbd1b2cbf50ed66a9169d",
+            "layer": "effective",
+            "complete": true,
+            "digest_sha256": "4fea13dc8eefe2e207092cc4b66e1017f406b96f790bbd1b2cbf50ed66a9169d",
+            "digest_matches_manifest": true,
+            "readable_length": 2048,
+            "readable_sha256": "4fea13dc8eefe2e207092cc4b66e1017f406b96f790bbd1b2cbf50ed66a9169d",
+            "ranges": [
+              {
+                "start": 0,
+                "end": 2048,
+                "length": 2048,
+                "block": "v1-log-0+v1-log-1+v1-log-2+v1-log-3",
+                "state": "ok-scan",
+                "source": "",
+                "blocks": [
+                  "v1-log-0",
+                  "v1-log-1",
+                  "v1-log-2",
+                  "v1-log-3"
+                ],
+                "states": [
+                  "ok-scan",
+                  "ok-scan",
+                  "ok-scan",
+                  "ok-scan"
+                ]
+              }
+            ],
+            "gaps": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "arch-2026-12-01",
+      "name": "sample-backup",
+      "version": "2026-12-01",
+      "created_at": "2026-12-07T09:00:00Z",
+      "status_base": "partial",
+      "status_effective": "partial",
+      "files": [
+        {
+          "path": "shared/base.txt",
+          "size": 3072,
+          "expected_sha256": "ab87abf0ba09408639e9f6ecb7922dd096ea96c64c77370970dcd0e12a22ccf7",
+          "base": {
+            "archive": "arch-2026-12-01",
+            "path": "shared/base.txt",
+            "size": 3072,
+            "expected_sha256": "ab87abf0ba09408639e9f6ecb7922dd096ea96c64c77370970dcd0e12a22ccf7",
+            "layer": "base",
+            "complete": false,
+            "digest_sha256": null,
+            "digest_matches_manifest": null,
+            "readable_length": 2560,
+            "readable_sha256": "a9d994c49b9e206fba6bd511ac7c51578e04b1c03ed745093249315c72249459",
+            "ranges": [
+              {
+                "start": 0,
+                "end": 1536,
+                "length": 1536,
+                "block": "shared-base-0+shared-base-1+shared-base-2",
+                "state": "mixed",
+                "source": "",
+                "blocks": [
+                  "shared-base-0",
+                  "shared-base-1",
+                  "shared-base-2"
+                ],
+                "states": [
+                  "ok-index",
+                  "ok-index",
+                  "ok-scan"
+                ]
+              },
+              {
+                "start": 2048,
+                "end": 3072,
+                "length": 1024,
+                "block": "shared-base-4+shared-base-5",
+                "state": "ok-scan",
+                "source": "",
+                "blocks": [
+                  "shared-base-4",
+                  "shared-base-5"
+                ],
+                "states": [
+                  "ok-scan",
+                  "ok-scan"
+                ]
+              }
+            ],
+            "gaps": [
+              {
+                "start": 1536,
+                "end": 2048,
+                "length": 512,
+                "block": "shared-base-3",
+                "state": "corrupt"
+              }
+            ]
+          },
+          "effective": {
+            "archive": "arch-2026-12-01",
+            "path": "shared/base.txt",
+            "size": 3072,
+            "expected_sha256": "ab87abf0ba09408639e9f6ecb7922dd096ea96c64c77370970dcd0e12a22ccf7",
+            "layer": "effective",
+            "complete": false,
+            "digest_sha256": null,
+            "digest_matches_manifest": null,
+            "readable_length": 2560,
+            "readable_sha256": "a9d994c49b9e206fba6bd511ac7c51578e04b1c03ed745093249315c72249459",
+            "ranges": [
+              {
+                "start": 0,
+                "end": 1536,
+                "length": 1536,
+                "block": "shared-base-0+shared-base-1+shared-base-2",
+                "state": "mixed",
+                "source": "",
+                "blocks": [
+                  "shared-base-0",
+                  "shared-base-1",
+                  "shared-base-2"
+                ],
+                "states": [
+                  "ok-index",
+                  "ok-index",
+                  "ok-scan"
+                ]
+              },
+              {
+                "start": 2048,
+                "end": 3072,
+                "length": 1024,
+                "block": "shared-base-4+shared-base-5",
+                "state": "ok-scan",
+                "source": "",
+                "blocks": [
+                  "shared-base-4",
+                  "shared-base-5"
+                ],
+                "states": [
+                  "ok-scan",
+                  "ok-scan"
+                ]
+              }
+            ],
+            "gaps": [
+              {
+                "start": 1536,
+                "end": 2048,
+                "length": 512,
+                "block": "shared-base-3",
+                "state": "corrupt"
+              }
+            ]
+          }
+        },
+        {
+          "path": "config/settings.json",
+          "size": 384,
+          "expected_sha256": "0caaf2b72e34151aa8407d393853827486ee91c2b279c95f78a4ba44103acf5c",
+          "base": {
+            "archive": "arch-2026-12-01",
+            "path": "config/settings.json",
+            "size": 384,
+            "expected_sha256": "0caaf2b72e34151aa8407d393853827486ee91c2b279c95f78a4ba44103acf5c",
+            "layer": "base",
+            "complete": true,
+            "digest_sha256": "0caaf2b72e34151aa8407d393853827486ee91c2b279c95f78a4ba44103acf5c",
+            "digest_matches_manifest": true,
+            "readable_length": 384,
+            "readable_sha256": "0caaf2b72e34151aa8407d393853827486ee91c2b279c95f78a4ba44103acf5c",
+            "ranges": [
+              {
+                "start": 0,
+                "end": 384,
+                "length": 384,
+                "block": "cfg-settings-0",
+                "state": "ok-scan",
+                "source": "scan-resync",
+                "blocks": [
+                  "cfg-settings-0"
+                ],
+                "states": [
+                  "ok-scan"
+                ]
+              }
+            ],
+            "gaps": []
+          },
+          "effective": {
+            "archive": "arch-2026-12-01",
+            "path": "config/settings.json",
+            "size": 384,
+            "expected_sha256": "0caaf2b72e34151aa8407d393853827486ee91c2b279c95f78a4ba44103acf5c",
+            "layer": "effective",
+            "complete": true,
+            "digest_sha256": "0caaf2b72e34151aa8407d393853827486ee91c2b279c95f78a4ba44103acf5c",
+            "digest_matches_manifest": true,
+            "readable_length": 384,
+            "readable_sha256": "0caaf2b72e34151aa8407d393853827486ee91c2b279c95f78a4ba44103acf5c",
+            "ranges": [
+              {
+                "start": 0,
+                "end": 384,
+                "length": 384,
+                "block": "cfg-settings-0",
+                "state": "ok-scan",
+                "source": "scan-resync",
+                "blocks": [
+                  "cfg-settings-0"
+                ],
+                "states": [
+                  "ok-scan"
+                ]
+              }
+            ],
+            "gaps": []
+          }
+        },
+        {
+          "path": "logs/week-48.log",
+          "size": 2560,
+          "expected_sha256": "2708f94aa8b5034a6877e2b33743c027b26211f265d32dd08070f94d8c4b31a5",
+          "base": {
+            "archive": "arch-2026-12-01",
+            "path": "logs/week-48.log",
+            "size": 2560,
+            "expected_sha256": "2708f94aa8b5034a6877e2b33743c027b26211f265d32dd08070f94d8c4b31a5",
+            "layer": "base",
+            "complete": false,
+            "digest_sha256": null,
+            "digest_matches_manifest": null,
+            "readable_length": 2048,
+            "readable_sha256": "27d66c50a523c7a1230fa7570411619c23db7aca0f42df9528e22deb36f98f61",
+            "ranges": [
+              {
+                "start": 0,
+                "end": 1024,
+                "length": 1024,
+                "block": "v2-log-0+v2-log-1",
+                "state": "ok-scan",
+                "source": "",
+                "blocks": [
+                  "v2-log-0",
+                  "v2-log-1"
+                ],
+                "states": [
+                  "ok-scan",
+                  "ok-scan"
+                ]
+              },
+              {
+                "start": 1536,
+                "end": 2560,
+                "length": 1024,
+                "block": "v2-log-3+v2-log-4",
+                "state": "ok-scan",
+                "source": "",
+                "blocks": [
+                  "v2-log-3",
+                  "v2-log-4"
+                ],
+                "states": [
+                  "ok-scan",
+                  "ok-scan"
+                ]
+              }
+            ],
+            "gaps": [
+              {
+                "start": 1024,
+                "end": 1536,
+                "length": 512,
+                "block": "v2-log-2",
+                "state": "corrupt"
+              }
+            ]
+          },
+          "effective": {
+            "archive": "arch-2026-12-01",
+            "path": "logs/week-48.log",
+            "size": 2560,
+            "expected_sha256": "2708f94aa8b5034a6877e2b33743c027b26211f265d32dd08070f94d8c4b31a5",
+            "layer": "effective",
+            "complete": false,
+            "digest_sha256": null,
+            "digest_matches_manifest": null,
+            "readable_length": 2048,
+            "readable_sha256": "27d66c50a523c7a1230fa7570411619c23db7aca0f42df9528e22deb36f98f61",
+            "ranges": [
+              {
+                "start": 0,
+                "end": 1024,
+                "length": 1024,
+                "block": "v2-log-0+v2-log-1",
+                "state": "ok-scan",
+                "source": "",
+                "blocks": [
+                  "v2-log-0",
+                  "v2-log-1"
+                ],
+                "states": [
+                  "ok-scan",
+                  "ok-scan"
+                ]
+              },
+              {
+                "start": 1536,
+                "end": 2560,
+                "length": 1024,
+                "block": "v2-log-3+v2-log-4",
+                "state": "ok-scan",
+                "source": "",
+                "blocks": [
+                  "v2-log-3",
+                  "v2-log-4"
+                ],
+                "states": [
+                  "ok-scan",
+                  "ok-scan"
+                ]
+              }
+            ],
+            "gaps": [
+              {
+                "start": 1024,
+                "end": 1536,
+                "length": 512,
+                "block": "v2-log-2",
+                "state": "corrupt"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "arch-2026-12-07",
+      "name": "sample-backup",
+      "version": "2026-12-07",
+      "created_at": "2026-12-07T09:00:00Z",
+      "status_base": "partial",
+      "status_effective": "partial",
+      "files": [
+        {
+          "path": "shared/base.txt",
+          "size": 3072,
+          "expected_sha256": "ab87abf0ba09408639e9f6ecb7922dd096ea96c64c77370970dcd0e12a22ccf7",
+          "base": {
+            "archive": "arch-2026-12-07",
+            "path": "shared/base.txt",
+            "size": 3072,
+            "expected_sha256": "ab87abf0ba09408639e9f6ecb7922dd096ea96c64c77370970dcd0e12a22ccf7",
+            "layer": "base",
+            "complete": false,
+            "digest_sha256": null,
+            "digest_matches_manifest": null,
+            "readable_length": 2560,
+            "readable_sha256": "a9d994c49b9e206fba6bd511ac7c51578e04b1c03ed745093249315c72249459",
+            "ranges": [
+              {
+                "start": 0,
+                "end": 1536,
+                "length": 1536,
+                "block": "shared-base-0+shared-base-1+shared-base-2",
+                "state": "mixed",
+                "source": "",
+                "blocks": [
+                  "shared-base-0",
+                  "shared-base-1",
+                  "shared-base-2"
+                ],
+                "states": [
+                  "ok-index",
+                  "ok-index",
+                  "ok-scan"
+                ]
+              },
+              {
+                "start": 2048,
+                "end": 3072,
+                "length": 1024,
+                "block": "shared-base-4+shared-base-5",
+                "state": "ok-scan",
+                "source": "",
+                "blocks": [
+                  "shared-base-4",
+                  "shared-base-5"
+                ],
+                "states": [
+                  "ok-scan",
+                  "ok-scan"
+                ]
+              }
+            ],
+            "gaps": [
+              {
+                "start": 1536,
+                "end": 2048,
+                "length": 512,
+                "block": "shared-base-3",
+                "state": "corrupt"
+              }
+            ]
+          },
+          "effective": {
+            "archive": "arch-2026-12-07",
+            "path": "shared/base.txt",
+            "size": 3072,
+            "expected_sha256": "ab87abf0ba09408639e9f6ecb7922dd096ea96c64c77370970dcd0e12a22ccf7",
+            "layer": "effective",
+            "complete": false,
+            "digest_sha256": null,
+            "digest_matches_manifest": null,
+            "readable_length": 2560,
+            "readable_sha256": "a9d994c49b9e206fba6bd511ac7c51578e04b1c03ed745093249315c72249459",
+            "ranges": [
+              {
+                "start": 0,
+                "end": 1536,
+                "length": 1536,
+                "block": "shared-base-0+shared-base-1+shared-base-2",
+                "state": "mixed",
+                "source": "",
+                "blocks": [
+                  "shared-base-0",
+                  "shared-base-1",
+                  "shared-base-2"
+                ],
+                "states": [
+                  "ok-index",
+                  "ok-index",
+                  "ok-scan"
+                ]
+              },
+              {
+                "start": 2048,
+                "end": 3072,
+                "length": 1024,
+                "block": "shared-base-4+shared-base-5",
+                "state": "ok-scan",
+                "source": "",
+                "blocks": [
+                  "shared-base-4",
+                  "shared-base-5"
+                ],
+                "states": [
+                  "ok-scan",
+                  "ok-scan"
+                ]
+              }
+            ],
+            "gaps": [
+              {
+                "start": 1536,
+                "end": 2048,
+                "length": 512,
+                "block": "shared-base-3",
+                "state": "corrupt"
+              }
+            ]
+          }
+        },
+        {
+          "path": "config/settings.json",
+          "size": 384,
+          "expected_sha256": "0caaf2b72e34151aa8407d393853827486ee91c2b279c95f78a4ba44103acf5c",
+          "base": {
+            "archive": "arch-2026-12-07",
+            "path": "config/settings.json",
+            "size": 384,
+            "expected_sha256": "0caaf2b72e34151aa8407d393853827486ee91c2b279c95f78a4ba44103acf5c",
+            "layer": "base",
+            "complete": true,
+            "digest_sha256": "0caaf2b72e34151aa8407d393853827486ee91c2b279c95f78a4ba44103acf5c",
+            "digest_matches_manifest": true,
+            "readable_length": 384,
+            "readable_sha256": "0caaf2b72e34151aa8407d393853827486ee91c2b279c95f78a4ba44103acf5c",
+            "ranges": [
+              {
+                "start": 0,
+                "end": 384,
+                "length": 384,
+                "block": "cfg-settings-0",
+                "state": "ok-scan",
+                "source": "scan-resync",
+                "blocks": [
+                  "cfg-settings-0"
+                ],
+                "states": [
+                  "ok-scan"
+                ]
+              }
+            ],
+            "gaps": []
+          },
+          "effective": {
+            "archive": "arch-2026-12-07",
+            "path": "config/settings.json",
+            "size": 384,
+            "expected_sha256": "0caaf2b72e34151aa8407d393853827486ee91c2b279c95f78a4ba44103acf5c",
+            "layer": "effective",
+            "complete": true,
+            "digest_sha256": "0caaf2b72e34151aa8407d393853827486ee91c2b279c95f78a4ba44103acf5c",
+            "digest_matches_manifest": true,
+            "readable_length": 384,
+            "readable_sha256": "0caaf2b72e34151aa8407d393853827486ee91c2b279c95f78a4ba44103acf5c",
+            "ranges": [
+              {
+                "start": 0,
+                "end": 384,
+                "length": 384,
+                "block": "cfg-settings-0",
+                "state": "ok-scan",
+                "source": "scan-resync",
+                "blocks": [
+                  "cfg-settings-0"
+                ],
+                "states": [
+                  "ok-scan"
+                ]
+              }
+            ],
+            "gaps": []
+          }
+        },
+        {
+          "path": "logs/week-49.log",
+          "size": 2816,
+          "expected_sha256": "a73e2a2a63df5d94a4ffc115994f407cc02143ce2ab0736294e242388006a7a2",
+          "base": {
+            "archive": "arch-2026-12-07",
+            "path": "logs/week-49.log",
+            "size": 2816,
+            "expected_sha256": "a73e2a2a63df5d94a4ffc115994f407cc02143ce2ab0736294e242388006a7a2",
+            "layer": "base",
+            "complete": false,
+            "digest_sha256": null,
+            "digest_matches_manifest": null,
+            "readable_length": 2048,
+            "readable_sha256": "2853cd4284fc26aa5e751b71b6e4fbb6d2d823f0be0e0ba36db45dbd3ccafec3",
+            "ranges": [
+              {
+                "start": 0,
+                "end": 2048,
+                "length": 2048,
+                "block": "v3-log-0+v3-log-1+v3-log-2+v3-log-3",
+                "state": "ok-scan",
+                "source": "",
+                "blocks": [
+                  "v3-log-0",
+                  "v3-log-1",
+                  "v3-log-2",
+                  "v3-log-3"
+                ],
+                "states": [
+                  "ok-scan",
+                  "ok-scan",
+                  "ok-scan",
+                  "ok-scan"
+                ]
+              }
+            ],
+            "gaps": [
+              {
+                "start": 2048,
+                "end": 2560,
+                "length": 512,
+                "block": "v3-log-4",
+                "state": "truncated"
+              },
+              {
+                "start": 2560,
+                "end": 2816,
+                "length": 256,
+                "block": "v3-log-5",
+                "state": "missing"
+              }
+            ]
+          },
+          "effective": {
+            "archive": "arch-2026-12-07",
+            "path": "logs/week-49.log",
+            "size": 2816,
+            "expected_sha256": "a73e2a2a63df5d94a4ffc115994f407cc02143ce2ab0736294e242388006a7a2",
+            "layer": "effective",
+            "complete": false,
+            "digest_sha256": null,
+            "digest_matches_manifest": null,
+            "readable_length": 2048,
+            "readable_sha256": "2853cd4284fc26aa5e751b71b6e4fbb6d2d823f0be0e0ba36db45dbd3ccafec3",
+            "ranges": [
+              {
+                "start": 0,
+                "end": 2048,
+                "length": 2048,
+                "block": "v3-log-0+v3-log-1+v3-log-2+v3-log-3",
+                "state": "ok-scan",
+                "source": "",
+                "blocks": [
+                  "v3-log-0",
+                  "v3-log-1",
+                  "v3-log-2",
+                  "v3-log-3"
+                ],
+                "states": [
+                  "ok-scan",
+                  "ok-scan",
+                  "ok-scan",
+                  "ok-scan"
+                ]
+              }
+            ],
+            "gaps": [
+              {
+                "start": 2048,
+                "end": 2560,
+                "length": 512,
+                "block": "v3-log-4",
+                "state": "truncated"
+              },
+              {
+                "start": 2560,
+                "end": 2816,
+                "length": 256,
+                "block": "v3-log-5",
+                "state": "missing"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "arch-2026-12-08",
+      "name": "sample-backup",
+      "version": "2026-12-08",
+      "created_at": "2026-12-07T09:00:00Z",
+      "status_base": "unrecoverable",
+      "status_effective": "unrecoverable",
+      "files": [
+        {
+          "path": "data/only-here.bin",
+          "size": 1536,
+          "expected_sha256": "93b2540c97b27883064b87f98eda6529c5d864a8ee42f3443452f4c03cf33e4f",
+          "base": {
+            "archive": "arch-2026-12-08",
+            "path": "data/only-here.bin",
+            "size": 1536,
+            "expected_sha256": "93b2540c97b27883064b87f98eda6529c5d864a8ee42f3443452f4c03cf33e4f",
+            "layer": "base",
+            "complete": false,
+            "digest_sha256": null,
+            "digest_matches_manifest": null,
+            "readable_length": 0,
+            "readable_sha256": null,
+            "ranges": [],
+            "gaps": [
+              {
+                "start": 0,
+                "end": 512,
+                "length": 512,
+                "block": "v4-only-0",
+                "state": "missing"
+              },
+              {
+                "start": 512,
+                "end": 1024,
+                "length": 512,
+                "block": "v4-only-1",
+                "state": "missing"
+              },
+              {
+                "start": 1024,
+                "end": 1536,
+                "length": 512,
+                "block": "v4-only-2",
+                "state": "missing"
+              }
+            ]
+          },
+          "effective": {
+            "archive": "arch-2026-12-08",
+            "path": "data/only-here.bin",
+            "size": 1536,
+            "expected_sha256": "93b2540c97b27883064b87f98eda6529c5d864a8ee42f3443452f4c03cf33e4f",
+            "layer": "effective",
+            "complete": false,
+            "digest_sha256": null,
+            "digest_matches_manifest": null,
+            "readable_length": 0,
+            "readable_sha256": null,
+            "ranges": [],
+            "gaps": [
+              {
+                "start": 0,
+                "end": 512,
+                "length": 512,
+                "block": "v4-only-0",
+                "state": "missing"
+              },
+              {
+                "start": 512,
+                "end": 1024,
+                "length": 512,
+                "block": "v4-only-1",
+                "state": "missing"
+              },
+              {
+                "start": 1024,
+                "end": 1536,
+                "length": 512,
+                "block": "v4-only-2",
+                "state": "missing"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

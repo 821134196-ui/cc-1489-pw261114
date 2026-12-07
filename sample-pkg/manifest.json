@@ -1,0 +1,445 @@
+{
+  "format": "bpkg-manifest/1",
+  "package": "pointwise-delivery-sample",
+  "block_size": 512,
+  "created_at": "2026-12-07T09:00:00Z",
+  "blocks": [
+    {
+      "id": "shared-base-0",
+      "sha256": "be73137700f7e2d0cbf3b9062a2b550f5249338955cce384190ccd5919991014",
+      "length": 512,
+      "offset": 0
+    },
+    {
+      "id": "shared-base-1",
+      "sha256": "a73b6e67b7f4877615ced4b8a09f1409038b1d12b2e02ba6a6197e79de16e697",
+      "length": 512,
+      "offset": 575
+    },
+    {
+      "id": "shared-base-2",
+      "sha256": "08c165b174b42b2bd9e1e442353ea065892a553c0fd08f4b7d8cdbc5d91d300c",
+      "length": 512,
+      "offset": 1150
+    },
+    {
+      "id": "shared-base-3",
+      "sha256": "b01346703931946bf95ebaf148671a3f4dc088103c997bcc9af63caf08875cce",
+      "length": 512,
+      "offset": 1725
+    },
+    {
+      "id": "shared-base-4",
+      "sha256": "0ce03843ad34fd774b613dfa8d1aac6156cdd61ade591e0cca4d2c29b0df967b",
+      "length": 512,
+      "offset": 2300
+    },
+    {
+      "id": "shared-base-5",
+      "sha256": "0fbf2c2f037c7fd39209f8bc6f8a10723d7467aa7abf686662999e8d781ce1e8",
+      "length": 512,
+      "offset": 2875
+    },
+    {
+      "id": "v1-log-0",
+      "sha256": "13aa401293f5336964a2b7293db21baec3b29087912f73bbdffb3053c0154715",
+      "length": 512,
+      "offset": 3450
+    },
+    {
+      "id": "v1-log-1",
+      "sha256": "b44e280169a84e61f0609b15488058452f067a2b8d1dcb174fe428fa8f7890f7",
+      "length": 512,
+      "offset": 4020
+    },
+    {
+      "id": "v1-log-2",
+      "sha256": "b0f58e57ebdb09dd76867091eb37efc479b70d67ee1dace444515c6cbc9a1521",
+      "length": 512,
+      "offset": 4590
+    },
+    {
+      "id": "v1-log-3",
+      "sha256": "881f62a2d12dfebdd82052916f343cac7cff7892b090eff93aedb3a86ab0d36a",
+      "length": 512,
+      "offset": 5160
+    },
+    {
+      "id": "cfg-settings-0",
+      "sha256": "0caaf2b72e34151aa8407d393853827486ee91c2b279c95f78a4ba44103acf5c",
+      "length": 384,
+      "offset": 5730
+    },
+    {
+      "id": "v2-log-0",
+      "sha256": "9ee1717c4822e1ab6205f43c3734bd3a5325913ff2b56359f21793303c797d0e",
+      "length": 512,
+      "offset": 6178
+    },
+    {
+      "id": "v2-log-1",
+      "sha256": "5d8f726ffa56010837200d21d47ac8b547a02fc6e95de4718d86bdc6cea6b54f",
+      "length": 512,
+      "offset": 6748
+    },
+    {
+      "id": "v2-log-2",
+      "sha256": "8707d111b531edc73361cfbafb2cedda3bcb8918d49254a1a163f95f639bfead",
+      "length": 512,
+      "offset": 7318
+    },
+    {
+      "id": "v2-log-3",
+      "sha256": "b2e733cb8e5334e04c3b77c689b1e2c2ca44c0f0a6b79d391444d798e7a5f4f5",
+      "length": 512,
+      "offset": 7888
+    },
+    {
+      "id": "v2-log-4",
+      "sha256": "0acc69438f1791bc2a36d6c75ad6ba8e4b6544ae0d9008fea714b134702a4421",
+      "length": 512,
+      "offset": 8458
+    },
+    {
+      "id": "v3-log-0",
+      "sha256": "12db084b03d3b16548f56bc7ebf668ae729244134a25db08f46e37727c15b519",
+      "length": 512,
+      "offset": 9028
+    },
+    {
+      "id": "v3-log-1",
+      "sha256": "c94b2ea13389cc86621a28f37096e647a2bc0b3f7dce52657bd46177d59db866",
+      "length": 512,
+      "offset": 9598
+    },
+    {
+      "id": "v3-log-2",
+      "sha256": "6636268403573592296f3ff4b8c2172d18ff3351851aadb71c272ba45c8e3d32",
+      "length": 512,
+      "offset": 10168
+    },
+    {
+      "id": "v3-log-3",
+      "sha256": "536da2d5a1901cc09aa52fc40d4f9c0106a93455b3eec1ee1e406536b9d9831e",
+      "length": 512,
+      "offset": 10738
+    },
+    {
+      "id": "v3-log-4",
+      "sha256": "06925420982cc870a79a504c9977491c13d57b3f897159047f701b2f549c6257",
+      "length": 512,
+      "offset": 11308
+    },
+    {
+      "id": "v3-log-5",
+      "sha256": "42b4bf362276fe7555fc165f177f12b3ad913743cef3303f638dd75abd7dc062",
+      "length": 256,
+      "offset": 11878
+    },
+    {
+      "id": "v4-only-0",
+      "sha256": "95ea84d783983b4560931a8665d9d49e93607f4c98db5899c818fb1b5d1ecb25",
+      "length": 512,
+      "offset": 12192
+    },
+    {
+      "id": "v4-only-1",
+      "sha256": "5ce404fc59f5ac93b362dd20fc31a1f3b664d89e831518a677d970f4bac60960",
+      "length": 512,
+      "offset": 12763
+    },
+    {
+      "id": "v4-only-2",
+      "sha256": "8c9d63c8e1a56bddda6487d150b020f6118427d9eb3ce8aa27af56af0d794bf4",
+      "length": 512,
+      "offset": 13334
+    }
+  ],
+  "archives": [
+    {
+      "id": "arch-2026-11-20",
+      "name": "sample-backup",
+      "version": "2026-11-20",
+      "created_at": "2026-12-07T09:00:00Z",
+      "files": [
+        {
+          "path": "shared/base.txt",
+          "size": 3072,
+          "sha256": "ab87abf0ba09408639e9f6ecb7922dd096ea96c64c77370970dcd0e12a22ccf7",
+          "extents": [
+            {
+              "block": "shared-base-0",
+              "file_offset": 0,
+              "length": 512
+            },
+            {
+              "block": "shared-base-1",
+              "file_offset": 512,
+              "length": 512
+            },
+            {
+              "block": "shared-base-2",
+              "file_offset": 1024,
+              "length": 512
+            },
+            {
+              "block": "shared-base-3",
+              "file_offset": 1536,
+              "length": 512
+            },
+            {
+              "block": "shared-base-4",
+              "file_offset": 2048,
+              "length": 512
+            },
+            {
+              "block": "shared-base-5",
+              "file_offset": 2560,
+              "length": 512
+            }
+          ]
+        },
+        {
+          "path": "logs/week-47.log",
+          "size": 2048,
+          "sha256": "4fea13dc8eefe2e207092cc4b66e1017f406b96f790bbd1b2cbf50ed66a9169d",
+          "extents": [
+            {
+              "block": "v1-log-0",
+              "file_offset": 0,
+              "length": 512
+            },
+            {
+              "block": "v1-log-1",
+              "file_offset": 512,
+              "length": 512
+            },
+            {
+              "block": "v1-log-2",
+              "file_offset": 1024,
+              "length": 512
+            },
+            {
+              "block": "v1-log-3",
+              "file_offset": 1536,
+              "length": 512
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "arch-2026-12-01",
+      "name": "sample-backup",
+      "version": "2026-12-01",
+      "created_at": "2026-12-07T09:00:00Z",
+      "files": [
+        {
+          "path": "shared/base.txt",
+          "size": 3072,
+          "sha256": "ab87abf0ba09408639e9f6ecb7922dd096ea96c64c77370970dcd0e12a22ccf7",
+          "extents": [
+            {
+              "block": "shared-base-0",
+              "file_offset": 0,
+              "length": 512
+            },
+            {
+              "block": "shared-base-1",
+              "file_offset": 512,
+              "length": 512
+            },
+            {
+              "block": "shared-base-2",
+              "file_offset": 1024,
+              "length": 512
+            },
+            {
+              "block": "shared-base-3",
+              "file_offset": 1536,
+              "length": 512
+            },
+            {
+              "block": "shared-base-4",
+              "file_offset": 2048,
+              "length": 512
+            },
+            {
+              "block": "shared-base-5",
+              "file_offset": 2560,
+              "length": 512
+            }
+          ]
+        },
+        {
+          "path": "config/settings.json",
+          "size": 384,
+          "sha256": "0caaf2b72e34151aa8407d393853827486ee91c2b279c95f78a4ba44103acf5c",
+          "extents": [
+            {
+              "block": "cfg-settings-0",
+              "file_offset": 0,
+              "length": 384
+            }
+          ]
+        },
+        {
+          "path": "logs/week-48.log",
+          "size": 2560,
+          "sha256": "2708f94aa8b5034a6877e2b33743c027b26211f265d32dd08070f94d8c4b31a5",
+          "extents": [
+            {
+              "block": "v2-log-0",
+              "file_offset": 0,
+              "length": 512
+            },
+            {
+              "block": "v2-log-1",
+              "file_offset": 512,
+              "length": 512
+            },
+            {
+              "block": "v2-log-2",
+              "file_offset": 1024,
+              "length": 512
+            },
+            {
+              "block": "v2-log-3",
+              "file_offset": 1536,
+              "length": 512
+            },
+            {
+              "block": "v2-log-4",
+              "file_offset": 2048,
+              "length": 512
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "arch-2026-12-07",
+      "name": "sample-backup",
+      "version": "2026-12-07",
+      "created_at": "2026-12-07T09:00:00Z",
+      "files": [
+        {
+          "path": "shared/base.txt",
+          "size": 3072,
+          "sha256": "ab87abf0ba09408639e9f6ecb7922dd096ea96c64c77370970dcd0e12a22ccf7",
+          "extents": [
+            {
+              "block": "shared-base-0",
+              "file_offset": 0,
+              "length": 512
+            },
+            {
+              "block": "shared-base-1",
+              "file_offset": 512,
+              "length": 512
+            },
+            {
+              "block": "shared-base-2",
+              "file_offset": 1024,
+              "length": 512
+            },
+            {
+              "block": "shared-base-3",
+              "file_offset": 1536,
+              "length": 512
+            },
+            {
+              "block": "shared-base-4",
+              "file_offset": 2048,
+              "length": 512
+            },
+            {
+              "block": "shared-base-5",
+              "file_offset": 2560,
+              "length": 512
+            }
+          ]
+        },
+        {
+          "path": "config/settings.json",
+          "size": 384,
+          "sha256": "0caaf2b72e34151aa8407d393853827486ee91c2b279c95f78a4ba44103acf5c",
+          "extents": [
+            {
+              "block": "cfg-settings-0",
+              "file_offset": 0,
+              "length": 384
+            }
+          ]
+        },
+        {
+          "path": "logs/week-49.log",
+          "size": 2816,
+          "sha256": "a73e2a2a63df5d94a4ffc115994f407cc02143ce2ab0736294e242388006a7a2",
+          "extents": [
+            {
+              "block": "v3-log-0",
+              "file_offset": 0,
+              "length": 512
+            },
+            {
+              "block": "v3-log-1",
+              "file_offset": 512,
+              "length": 512
+            },
+            {
+              "block": "v3-log-2",
+              "file_offset": 1024,
+              "length": 512
+            },
+            {
+              "block": "v3-log-3",
+              "file_offset": 1536,
+              "length": 512
+            },
+            {
+              "block": "v3-log-4",
+              "file_offset": 2048,
+              "length": 512
+            },
+            {
+              "block": "v3-log-5",
+              "file_offset": 2560,
+              "length": 256
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "arch-2026-12-08",
+      "name": "sample-backup",
+      "version": "2026-12-08",
+      "created_at": "2026-12-07T09:00:00Z",
+      "files": [
+        {
+          "path": "data/only-here.bin",
+          "size": 1536,
+          "sha256": "93b2540c97b27883064b87f98eda6529c5d864a8ee42f3443452f4c03cf33e4f",
+          "extents": [
+            {
+              "block": "v4-only-0",
+              "file_offset": 0,
+              "length": 512
+            },
+            {
+              "block": "v4-only-1",
+              "file_offset": 512,
+              "length": 512
+            },
+            {
+              "block": "v4-only-2",
+              "file_offset": 1024,
+              "length": 512
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

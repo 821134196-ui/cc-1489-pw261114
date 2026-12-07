@@ -1,0 +1,7 @@
+BPKG-SAMPLE block=shared-base-3 tag=shared/base.txt target_len=512
+  shared-base-3 row=00000 code=00000000 pattern=Ab09Ab09Ab09Ab09Ab09Ab09Ab09Ab09
+  shared-base-3 row=00001 code=9e3779b1 pattern=Ab09Ab09Ab09Ab09Ab09Ab09Ab09Ab09
+  shared-base-3 row=00002 code=3c6ef362 pattern=Ab09Ab09Ab09Ab09Ab09Ab09Ab09Ab09
+  shared-base-3 row=00003 code=daa66d13 pattern=Ab09Ab09Ab09Ab09Ab09Ab09Ab09Ab09
+  shared-base-3 row=00004 code=78dde6c4 pattern=Ab09Ab09Ab09Ab09Ab09Ab09Ab09Ab09
+  shared-base-3 row=00005 code=17156075 
